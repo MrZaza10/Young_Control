@@ -122,6 +122,12 @@ GET /ranking/{semana}
 
 ---
 
+## Testes
+
+Testado via Swagger e Postman (direto do VScode).
+
+---
+
 ## Lógica do Ranking
 
 Sempre que um jovem é registrado via POST:
