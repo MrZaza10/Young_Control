@@ -142,17 +142,9 @@ models/rankingModel.py
 * Interface web completa
 * Painel administrativo
 * App mobile
-* QR Code para registro automático de presença
-* Autenticação de usuários
 
 ---
 
 ## Autores
 
-Projeto desenvolvido pela equipe do **Young Control** — Ministério de Jovens.
-
----
-
-## Licença
-
-Este projeto ainda **não possui licença definida**. Caso deseje torná-lo público, uma licença MIT pode ser adicionada.
+Projeto desenvolvido pela equipe do **Young Control** - Isaque e Kayo.
